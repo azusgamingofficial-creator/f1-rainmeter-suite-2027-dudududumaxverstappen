@@ -1,0 +1,13 @@
+[Variables]
+FirstRun=1
+Scale=1.00
+QuoteMode=ALL
+QuoteIntervalSec=25
+RbrPrimary=10,16,32,240
+RbrSurface=17,26,52,242
+RbrCrimson=225,6,0
+RbrGold=255,210,0
+RbrGreen=0,218,140
+RbrText=244,246,250,255
+RbrMuted=154,168,194,255
+RbrBorder=255,210,0,75
