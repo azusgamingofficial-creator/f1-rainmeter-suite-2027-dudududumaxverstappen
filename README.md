@@ -30,3 +30,10 @@ Complete Rainmeter 4.5+ pit-wall desktop suite for Windows 10/11 featuring the *
 - **Hover over any sticker** to **`+ ADD`** more stickers simultaneously (up to 13 slots), cycle (`◀`/`▶`), resize (`−`/`+`), or remove (`×`).
 
 ![MV33 Sticker Sheet](./MV33_Sticker_Sheet.png)
+
+<img width="1919" height="1036" alt="image" src="https://github.com/user-attachments/assets/0ec045da-bf68-493e-89aa-8ca30e94e614" />
+
+Heres an example of what it would look like on a desktop
+
+
+
